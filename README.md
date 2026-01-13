@@ -38,3 +38,7 @@ Screenshots of the dashboard are available in the **Dashboard_Screenshots** fold
 - Analyzed profit contribution across product categories
 - Highlighted customer segments driving maximum revenue
 
+🔗 Tableau Public Dashboard Link:
+https://public.tableau.com/shared/SH3J6MKZS?:display_count=n&:origin=viz_share_link
+
+
